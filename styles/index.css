@@ -1,0 +1,728 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: Raleway;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #e9bf00;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 60px;
+}
+
+header img {
+    height: 50px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    margin-left: 30px;
+    font-size: 14px;
+}
+
+.Sect1 {
+    display: flex;
+    padding: 60px 60px;
+    margin-bottom: 20%;
+}
+
+.Sect1 img {
+    width: 45%;
+}
+
+.Sect1 .text1 {
+    width: 50%;
+    margin-left: 90px;
+    margin-top: 3%;
+}
+
+.text1 h1 {
+    font-family: 'Bebas Neue';
+    font-size: 80px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.text1 p {
+    font-family: 'Open Sans';
+    font-size: 16px;
+    align-items: center;
+    padding-right: 80px;
+}
+
+.text1 button {
+    margin-top: 30px;
+    padding: 10px 20px;
+    background-color: #e9bf00;
+    border: none;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.Intermedio {
+    display: flex;
+    background-color: rgb(217, 217, 217);
+    padding: 70px 60px;
+    margin: -50px 130px 0;
+    gap: 170px;
+    position: absolute;
+    top: 100%;
+    transform: translateX(2%);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.40);
+}
+
+.text2 h2 {
+    font-size: 48px;
+    color: #e9bf00;
+}
+
+.text2 p {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.resalte {
+    font-weight: bold;
+    text-decoration: none;
+    color: #111;
+}
+
+.estadisticas {
+    display: flex;
+    justify-content: space-evenly;
+    width: 600px;
+    height: auto;
+    gap: 50px;
+}
+
+.estadisticas img {
+    width: 200px;
+    height: 200px;
+}
+
+.Sect2 {
+    background-color: #e9bf00;
+    padding: 80px 60px;
+}
+
+.text3 h2 {
+    margin-top: 20%;
+    font-family: 'Bebas Neue';
+    font-size: 80px;
+    font-weight: 500;
+    color: black;
+}
+
+.text3 p {
+    font-family: 'Open Sans';
+    font-size: 14px;
+    color: black;
+}
+
+.text3 button {
+    margin-top: 30px;
+    padding: 10px 30px;
+    background-color: black;
+    border: none;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.imagen-fam {
+    display: flex;
+    margin-left: 380px;
+    margin-top: -190px;
+}
+
+.Sect3 {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    width: 70%;
+    max-width: 1100px;
+    margin: 100px auto;
+    background: #fff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.Sect3 img {
+    width: 55%;
+    height: auto;
+}
+
+.text4 {
+    padding: 40px;
+    max-width: 500px;
+}
+
+.Sect3 .text4 h2 {
+    font-family: 'Bebas Neue';
+    font-size: 75px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #e9bf00;
+}
+
+.Sect3 button {
+    margin-top: 30px;
+    padding: 10px 30px;
+    background-color: #000000;
+    border: none;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.Sect3 .estadis img {
+    width: 200px;
+    height: auto;
+    margin-left: 150px;
+    margin-top: 20px;
+}
+
+.text4 p {
+    font-family: 'Open Sans';
+    font-size: 14px;
+    color: black;
+    margin-top: 20px;
+}
+
+.Sect4 {
+    background-color: #000000;
+    align-items: column;
+    text-align: center;
+    padding: 60px 0;
+}
+
+.Sect4 h2 {
+    font-family: 'Bebas Neue';
+    color: #ffd417;
+    font-size: 40px;
+    font-weight: 500;
+}
+
+
+.Sect4 p {
+    font-family: 'Open Sans';
+    font-size: 16px;
+    color: #ffffff;
+    margin: 20px 200px;
+}
+
+.Sect4 button {
+    font-family: 'Open Sans';
+    margin-top: 30px;
+    padding: 10px 30px;
+    background-color: #e9bf00;
+    border: none;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.Sect5 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    padding: 80px 100px;
+}
+
+.Sect5 img {
+    width: 50%;
+    height: auto;
+    margin-right: 90px;
+}
+
+.text5 h4 {
+    font-family: 'Bebas Neue';
+    font-size: 48px;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.text5 p {
+    font-family: 'Open Sans';
+    color: #222;
+    font-size: 15px;
+    margin-bottom: 25px;
+    max-width: 420px;
+}
+
+.text5 button {
+    background-color: #f6c900;
+    color: #000;
+    border: none;
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.Sect6 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e7e7e7;
+    padding: 80px 100px;
+    flex-direction: row-reverse;
+    gap: 80px;
+}
+
+.Sect6 img {
+    width: 50%;
+    height: auto;
+    margin-right: 10px;
+}
+
+.text6 h2 {
+    font-family: 'Bebas Neue';
+    font-size: 75px;
+    color: #000;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.text6 p {
+    font-family: 'Open Sans';
+    color: #222;
+    font-size: 15px;
+    margin-bottom: 25px;
+    max-width: 420px;
+}
+
+.text6 button {
+    background-color: #f6c900;
+    color: #000;
+    border: none;
+    padding: 10px 30px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.Sect7 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 80px;
+    padding: 100px 120px;
+    background-color: #fff;
+}
+
+.formulario {
+    background-color: #000;
+    color: #fff;
+    padding: 40px;
+    width: 520px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.formulario label {
+    font-size: 14px;
+}
+
+.formulario .union {
+    display: flex;
+    gap: 25px;
+}
+
+.formulario input {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #fff;
+    background-color: transparent;
+    color: #fff;
+    font-size: 14px;
+}
+
+.formulario textarea {
+    width: 100%;
+    padding: 30px;
+    border: 1px solid #fff;
+    background-color: transparent;
+    color: #fff;
+    font-size: 14px;
+}
+
+.Sect7 .formulario p {
+    font-size: 11px;
+    color: #ffffff;
+}
+
+.text7 {
+    margin-top: 80px;
+}
+
+.text7 h2 {
+    font-family: 'Bebas Neue';
+    font-size: 48px;
+    color: #f6c900;
+    line-height: 1.1;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.text7 p {
+    font-family: 'Open Sans';
+    font-size: 15px;
+    color: #222;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    max-width: 400px;
+}
+
+.text7 button {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 10px 35px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.Sect8 {
+    background-color: #e9bf00;
+    align-items: column;
+    text-align: center;
+    padding: 60px 0;
+
+}
+
+.Sect8 h4 {
+    font-family: 'Bebas Neue';
+    color: #000;
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.Sect8 img {
+    cursor: pointer;
+}
+
+.Sect8 p {
+    font-family: 'Open Sans';
+    font-size: 16px;
+    color: #000;
+    margin: 20px 200px;
+}
+
+.Sect8 button {
+    font-family: 'Open Sans';
+    margin-top: 30px;
+    padding: 10px 30px;
+    background-color: #000;
+    border: none;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+footer {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Open Sans';
+    padding: 50px 80px;
+    position: relative;
+}
+
+.logo {
+    width: 80px;
+    margin-bottom: 40px;
+}
+
+.links {
+    display: flex;
+    justify-content: flex-start;
+    gap: 100px;
+    margin-bottom: 40px;
+}
+
+.links p {
+    color: #f6c900;
+    margin: 6px 0;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid #555;
+    margin: 40px 0 20px 0;
+}
+
+.autor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.autor p {
+    color: #f6c900;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.autor .iconos img {
+    width: 20px;
+    height: 20px;
+    background-color: #e9bf00;
+    cursor: pointer;
+}
+
+@media (max-width: 1279px){
+  .Sect8 img {
+    width: 850px;
+  }
+
+  .Intermedio {
+    padding: 40px 30px;
+    width: 889px;
+    margin: -80px 0px 0;
+    gap: 100px;
+  }
+
+  .no {
+    width: 300px;
+  }
+
+  .si {
+    width: 800px;
+  }
+
+  .Sect3 {
+    width: 830px;
+  }
+
+  .Sect3 .estadis img {
+    margin-left: 30px;
+  }
+}
+
+@media (max-width: 920px){
+    .Sect1 img {
+        width: 42%;
+    }
+
+    .Intermedio {
+        width: 740px;
+        gap: 10px;
+        top: 107%;
+    }
+
+    .Sect8 img {
+        width: 700px;
+    }
+
+    .si {
+        width: 700px;
+    }
+
+    .estadisticas img {
+        width: 170px;
+        height: 200px;
+    }
+
+    .estadisticas {
+        align-items: center;
+    }
+
+    .text3 h2 {
+        margin-top: 25%;
+    }
+
+    .Sect3 {
+        width: 720px;
+    }
+
+    .Sect3 img {
+        width: 45%;
+    }
+
+    .Sect5 {
+        padding: 80px 50px;
+    }
+
+    .Sect6 {
+        padding: 80px 50px;
+    }
+
+    .Sect7 {
+        padding: 100px 50px;
+    }
+
+}
+
+@media (max-width: 768px){
+    header {
+        padding: 10px 20px;
+    }
+
+    .Sect5 img {
+        width: 65%;
+    }
+
+    .Sect6 img {
+        width: 65%;
+    }
+
+    .Sect1 {
+        flex-wrap: wrap-reverse;
+        padding: 50px 0;
+    }
+
+    .text1 p {
+        padding-right: 0;
+    }
+
+    .Sect8 img {
+        width: 430px;
+    }
+
+    .si {
+        width: 444px;
+    }
+
+    .Sect4 p {
+        margin: 20px 100px;
+    }
+
+    .Sect5 {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .Sect6 {
+        flex-wrap: wrap-reverse;
+    }
+
+    .Sect7 {
+        flex-wrap: wrap;
+        gap: 0;
+    }
+
+    .Intermedio {
+        width: 450px;
+        gap: 25px;
+        top: 163%;
+        flex-wrap: wrap;
+    }
+
+    .no {
+        margin-left: -375px;
+        margin-top: 250px;
+    }
+
+    .text3 h2 {
+        margin-top: 120%;
+    }
+
+    .Sect3 {
+        width: 420px;
+        flex-wrap: wrap-reverse;
+    }
+
+    .Sect3 img {
+        width: 50%;
+    }
+
+    .Sect3 button {
+        margin-bottom: 30px;
+    }
+
+    .text4 {
+        padding: 50px 80px;
+    }
+
+    .Sect1 img {
+        width: 80%;
+        margin-left: 40px;
+        margin-top: 40px;
+    }
+
+    .Sect8 p {
+        margin: 20px 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .Sect7 {
+        gap: 0;
+    }
+
+    header {
+        padding: 10px 5px;
+    }
+
+    nav a {
+    margin-left: 20px;
+    font-size: 10px;
+    }
+
+    .si {
+        width: 300px;
+    }
+
+    .Sect3 {
+        width: 300px;
+    }
+
+    .Sect3 img {
+        margin-top: 30px;
+    }
+
+    .Sect4 p {
+        margin: 20px 20px;
+    }
+
+    .no {
+        margin-left: -415px;
+    }
+
+    .estadisticas {
+        flex-wrap: wrap;
+    }
+
+    .Intermedio {
+        width: 330px;
+        gap: 30px;
+        top: 173%;
+    }
+
+    .text4 {
+        padding: 0px 15px;
+    }
+
+    .text3 h2 {
+        margin-top: 320%;
+    }
+
+    .Sect8 img {
+        width: 300px;
+    }
+
+    .Sect8 p {
+        margin: 20px 50px;
+    }
+}
